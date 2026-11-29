@@ -36,7 +36,7 @@ Add this to the page head. Both fonts are free Google Fonts.
 
 | Font | Used for |
 | --- | --- |
-| Chakra Petch | Page titles, headings, panel titles, buttons. Uppercase, except names and code (see Writing the words). |
+| Chakra Petch | Page titles, headings, panel titles, buttons. Titles and headings keep the case they are written in; buttons are uppercase, except names and code (see Writing the words). |
 | JetBrains Mono | Everything else, including body text, inputs, tables and labels |
 
 Long text in JetBrains Mono gets tiring, so pages people read (articles, docs, write-ups) follow the reading rules under Layout rules.
@@ -116,12 +116,12 @@ body {
   color: var(--text);
   font: 400 15px/24px var(--font-mono);
 }
-h1, h2, h3 { margin: 0; font-family: var(--font-display); text-transform: uppercase; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); }
 h1 { font-size: 40px; line-height: 44px; font-weight: 700; letter-spacing: 0.02em; color: var(--cyan); text-shadow: 0 0 18px rgba(0,240,255,0.5); }
 h2 { font-size: 26px; line-height: 31px; font-weight: 600; color: var(--text); }
 h3 { font-size: 18px; line-height: 23px; font-weight: 600; color: var(--text); }
-/* Names and code keep their case inside uppercase text. */
-.keep-case, h1 code, h2 code, h3 code, .btn code { text-transform: none; }
+/* Names and code keep their case inside uppercase text such as buttons. */
+.keep-case, .btn code { text-transform: none; }
 a { color: var(--cyan); text-decoration: none; }
 
 /* Reading pages: articles, docs, write-ups. Narrower lines and more leading for long mono text. */
@@ -244,7 +244,8 @@ If a table can be wider than the screen, put it in a wrapper with `overflow-x: a
 
 ## Writing the words
 
-- Page titles, headings, panel titles and buttons are uppercase. The CSS does this, so write them normally.
+- Page titles, headings and panel titles are in sentence case, as written. Uppercase glowing titles shout, and a long one is hard to read.
+- Buttons, small labels, window bars and table headings are uppercase. The CSS does this, so write them normally.
 - Names written in lowercase (commands, packages, repos, products such as `kiosk`) and code keep their case. Uppercasing them changes the name. Wrap them in `<code>`, or in `<span class="keep-case">` when they aren't code.
 - Small section labels start with two slashes, for example `// jobs waiting`.
 - Status words are uppercase inside square brackets, such as `[OK]`, `[WARN]`, `[FAILING]`, `[STALLED]`, `[IDLE]`.
@@ -305,7 +306,7 @@ Answer each question. If any answer is no, fix it first.
 - [ ] Does every status tag contain a bracketed word?
 - [ ] Is all normal text `--text` or `--dim`?
 - [ ] Is the page title the only cyan heading, and is every other cyan thing clickable or a focus outline?
-- [ ] Do lowercase names and code keep their case in headings and buttons?
+- [ ] Are titles and headings in sentence case, and do lowercase names and code keep their case in buttons?
 - [ ] On a page that is mostly text, is the text in a `.reading` column no wider than `68ch`?
 - [ ] Can you reach every button, link and input with the Tab key and see the yellow focus outline?
 - [ ] Does every input have a visible label?

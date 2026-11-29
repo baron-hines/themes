@@ -12,7 +12,7 @@ To build with it, follow [THEME.md](THEME.md). It has the tokens, the components
 - **Status is never color alone.** Every status tag holds a word, "Healthy" or "Failing", next to its color.
 - **Gentle, not bubbly.** Controls have a 6px radius and cards 12px. Only tags are pills.
 - **Two kinds of elevation, used sparingly.** `--shadow-raised` for cards resting on the page, `--shadow-floating` only for things that actually float, like menus and dialogs.
-- **Plain words, sentence case.** Buttons say what happens ("Create project", never "Submit"). Errors say what went wrong and how to fix it. Only the small mono labels are uppercase.
+- **Plain words, sentence case.** Buttons say what happens ("Create project", never "Submit"). Errors say what went wrong and how to fix it. Nothing is uppercase, not even labels.
 - **No neon.** No glows, gradients or effects. Those belong to the other theme.
 
 ## Foundations
@@ -20,7 +20,7 @@ To build with it, follow [THEME.md](THEME.md). It has the tokens, the components
 | | |
 |---|---|
 | **Color** | A cyan ramp from 50 to 950, with 700 as `--primary`. Neutrals `--ground`, `--surface`, `--border`, `--muted`, `--ink`. Status `--positive`, `--caution`, `--critical`, each with a tint. |
-| **Type** | Sora for titles and headings. IBM Plex Sans for everything people read. IBM Plex Mono for labels and code. |
+| **Type** | Sora for titles and headings. IBM Plex Sans for everything people read, labels included. IBM Plex Mono for code. |
 | **Space** | A 4px base. Cards pad 24px. Stacked controls sit 16px apart, sections 48px. |
 | **Shape** | `--radius-input` 6px, `--radius-card` 12px, `--radius-pill` for tags. |
 | **Depth** | `--shadow-raised` and `--shadow-floating`. |

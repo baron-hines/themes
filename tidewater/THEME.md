@@ -35,8 +35,8 @@ Add this to the page head. All three fonts are free Google Fonts.
 | Font | Used for |
 | --- | --- |
 | Sora | Page titles, headings, card titles, big numbers |
-| IBM Plex Sans | Everything a person reads, buttons, tables, forms |
-| IBM Plex Mono | Small uppercase labels and code only |
+| IBM Plex Sans | Everything a person reads, labels, buttons, tables, forms |
+| IBM Plex Mono | Code only |
 
 ## Tokens
 
@@ -127,7 +127,10 @@ h2 { font-size: 28px; line-height: 34px; letter-spacing: -0.01em; }
 h3 { font-size: 20px; line-height: 26px; }
 a { color: var(--primary); text-decoration: none; }
 .small { font-size: 13px; line-height: 20px; color: var(--muted); }
-.label { font: 500 12px/20px var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.label { font: 600 13px/20px var(--font-sans); color: var(--muted); }
+
+/* Reading pages: articles, docs, write-ups. About 75 characters a line, with more leading than the UI. */
+.reading p, .reading li, .reading blockquote { max-width: 56ch; line-height: 27px; }
 :focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 3px; }
 
 /* Buttons. Height is always 44px. */
@@ -170,7 +173,7 @@ input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--primary)
 
 /* Table rows. Use a grid and set grid-template-columns on the row. */
 .row { display: grid; gap: 16px; align-items: center; min-height: 52px; padding: 0 24px; border-top: 1px solid var(--border); font-variant-numeric: tabular-nums; }
-.row-head { min-height: 36px; font: 500 12px var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); border-top: 0; }
+.row-head { min-height: 36px; font: 600 13px var(--font-sans); color: var(--muted); border-top: 0; }
 a.row { color: inherit; }
 a.row:hover { background: var(--cyan-50); }
 
@@ -237,6 +240,14 @@ If a table can be wider than the screen, put it in a wrapper with `overflow-x: a
 - Anything clickable is at least 44px tall.
 - On phones everything stacks to one column. Tables scroll sideways inside their own wrapper. The page never scrolls sideways.
 
+### Reading pages
+
+The rules above are for dashboards and tools. A page that is mostly text, such as an article, a doc or a project write-up, uses these instead.
+
+- Put the text in `.reading`. Paragraphs, list items and quotes are at most `56ch` wide, about 75 characters of IBM Plex Sans. Longer lines are hard to follow back to the start of the next one.
+- Paragraphs, list items and quotes get a 27px line height instead of 25px.
+- Tables, code blocks and diagrams may use the full width of the column and scroll sideways inside their own wrapper.
+
 ## Charts
 
 - Line color is `--primary`. Fill under the line is `rgba(14, 116, 144, 0.12)`.
@@ -246,7 +257,7 @@ If a table can be wider than the screen, put it in a wrapper with `overflow-x: a
 
 ## Writing the words
 
-- Sentence case everywhere. Only the small mono labels are uppercase.
+- Sentence case everywhere, labels and table headings included. Nothing is uppercase.
 - A button says what happens: "Create project", "Retry failed". Never "Submit" or "OK".
 - An error says what went wrong and what to do next.
 - No exclamation marks. No emoji.
@@ -258,6 +269,7 @@ If a table can be wider than the screen, put it in a wrapper with `overflow-x: a
 - Do not use gradients, glows or neon effects. They belong to a different theme.
 - Do not use sharp corners on cards or buttons.
 - Do not remove the focus outline.
+- Do not uppercase or letter-space labels. A label is small sentence-case Plex Sans in `--muted`.
 - Do not use red and green as the only difference between two things. Always add a word.
 - Do not use icon fonts or emoji. Icons are inline SVG, 20px, 2px stroke, round caps, no fill, colored like the text beside them.
 
@@ -272,6 +284,8 @@ Answer each question. If any answer is no, fix it first.
 - [ ] Can you reach every button, link and input with the Tab key and see the focus outline?
 - [ ] Does every input have a visible label?
 - [ ] Is body text `--ink` or `--muted`, and never a cyan lighter than 700?
+- [ ] Is every label, heading and table heading in sentence case?
+- [ ] On a page that is mostly text, are paragraphs in a `.reading` column no wider than `56ch`?
 - [ ] At 400px wide, does the page stack to one column with no sideways page scroll?
 
 ## Source
