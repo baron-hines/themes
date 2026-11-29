@@ -138,10 +138,8 @@
             font-family: inherit;
         }
 
-        .mono-label {
-            font-family: var(--font-mono);
-            text-transform: uppercase;
-            font-size: 0.75rem;
+        .label {
+            font: 600 13px/20px var(--font-sans);
             color: var(--muted);
         }
     </style>
@@ -155,17 +153,17 @@
 
         <div class="grid-tiles">
             <div class="tile">
-                <div class="mono-label">Active Users</div>
+                <div class="label">Active users</div>
                 <div style="font-size: 2rem; font-weight: 700;">1,240</div>
                 <span class="status status-success">Healthy</span>
             </div>
             <div class="tile">
-                <div class="mono-label">Server Load</div>
+                <div class="label">Server load</div>
                 <div style="font-size: 2rem; font-weight: 700;">42%</div>
                 <span class="status status-success">Healthy</span>
             </div>
             <div class="tile">
-                <div class="mono-label">Failed Tasks</div>
+                <div class="label">Failed tasks</div>
                 <div style="font-size: 2rem; font-weight: 700;">3</div>
                 <span class="status status-warning">Warning</span>
             </div>

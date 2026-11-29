@@ -8,6 +8,9 @@ Most of these came from [baron-hines.github.io](https://baron-hines.github.io/),
 
 - [x] **Neon Terminal: reading pages.** A `.reading` column at most `68ch` wide with 26px line height for paragraphs, lists and quotes. (2026-11-27)
 - [x] **Neon Terminal: names and code keep their case.** Uppercase headings and buttons leave lowercase names and code alone, through `<code>` or `.keep-case`. (2026-11-27)
+- [x] **Tidewater: no uppercase labels.** Labels and table headings are sentence-case IBM Plex Sans at 13px, not letter-spaced uppercase mono. Plex Mono is for code only. (2026-11-28)
+- [x] **Tidewater: reading pages.** A `.reading` column whose paragraphs, lists and quotes are at most `56ch` wide (about 75 characters) with 27px line height. (2026-11-28)
+- [x] **Neon Terminal: titles and headings keep their case.** Uppercase stays for buttons, labels, window bars and table headings. A long uppercase glowing title shouted on a reading page. (2026-11-28)
 - [x] **Neon Terminal: cyan means clickable.** Section headings and card titles are `--text`. The page title is the only cyan heading. The token comment no longer lists headings under `--cyan`. (2026-11-27)
 
 ## Open
@@ -15,7 +18,6 @@ Most of these came from [baron-hines.github.io](https://baron-hines.github.io/),
 ### Both themes
 
 - [ ] **Article components.** Neither guide covers what a written page needs: tables in running text, blockquotes, code blocks, inline code, ordered lists, images with captions. Each site invents its own. For Neon Terminal, a code block could reuse the window pattern: a 32px `--line` title bar naming the language, over a `--panel` body.
-- [ ] **A reading layout for Tidewater too.** Its layout rules only cover the 1376px dashboard container. A reading column (about 70 characters, IBM Plex Sans at 16/25) would match Neon Terminal's `.reading`.
 - [ ] **Bar charts.** The chart rules cover lines and fills only. Proposed: bars use the line color at 15% (Neon Terminal) or 12% (Tidewater) fill with a solid 1.5px outline, and the one bar that matters (a winner, a current value) may be solid.
 
 - [ ] **Tags stretch inside table rows.** In both guides' table pattern, the status tag is a direct child of a `.row` grid, so the grid stretches it across its whole cell (a long outlined `[OK]` box in Neon Terminal, a long pill in Tidewater). Proposed: add `justify-self: start` to `.tag`. Found by rendering the guides' own markup on [the themes pages](https://baron-hines.github.io/projects/themes/).

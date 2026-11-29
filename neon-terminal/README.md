@@ -21,7 +21,7 @@ To build with it, follow [THEME.md](THEME.md). It has the tokens, the components
 | | |
 |---|---|
 | **Color** | Surfaces `--void`, `--panel`, `--line`. Text `--text` and `--dim`. Action `--cyan` (with hover, idle and tint strengths). Signals `--green`, `--acid`, `--red`, `--magenta`. |
-| **Type** | Chakra Petch for titles, headings and buttons, uppercase. JetBrains Mono for everything else. Names and code keep their case. |
+| **Type** | Chakra Petch for titles, headings and buttons. Titles and headings in sentence case, buttons uppercase. JetBrains Mono for everything else. Names and code keep their case. |
 | **Space** | An 8px grid. Panels pad 16 to 24px. Sections sit 24 to 48px apart. |
 | **Shape** | Square everywhere. A 10px corner cut on primary buttons. |
 | **Depth** | No shadows, only glow: `--glow-cyan`, `--glow-soft`, `--glow-panel`. |
