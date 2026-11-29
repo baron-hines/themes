@@ -31,5 +31,6 @@ To build with it, follow [THEME.md](THEME.md). It has the tokens, the components
 
 - [baron-hines.github.io](https://baron-hines.github.io/), as the dark mode. The [Neon Terminal page there](https://baron-hines.github.io/projects/themes/neon-terminal/) shows every token and component live.
 - The self-hosted Forgejo on the home server, as its dark theme.
+- The docs site on the home server (baron-hines/docs), as its dark mode, in `docs/stylesheets/theme.css`.
 
 Its light counterpart is [Tidewater](../tidewater/).
