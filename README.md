@@ -1,13 +1,14 @@
 # Themes
 
-Two design systems, kept as plain files so people and AI agents can apply them the same way every time:
+Three design systems, kept as plain files so people and AI agents can apply them the same way every time. Two are our own. Materia UI is someone else's, kept as a git submodule with a guide in the same shape as ours:
 
 | Theme | Mode | In one line |
 |---|---|---|
 | [Neon Terminal](neon-terminal/) | Dark | Signal in the dark: near-black, one hot cyan for action, neon only where it means something. |
 | [Tidewater](tidewater/) | Light | Cyan, then quiet: one calm hue for every action, cool neutrals, nothing extra. |
+| [Materia UI](materia-ui/) | Dark | A 1997 game menu: blue gradient windows in a silver bevel, pixel fonts, a gloved hand for a cursor. |
 
-Each one is complete on its own and has only its own mode. Together they make a light/dark pair: [baron-hines.github.io](https://baron-hines.github.io/) uses Tidewater in light mode and Neon Terminal in dark mode, and so do the home server's Forgejo, docs site and Glance start page, and terry's Proxmox web UI.
+Each one is complete on its own and has only its own mode. Tidewater and Neon Terminal make a light/dark pair: [baron-hines.github.io](https://baron-hines.github.io/) uses Tidewater in light mode and Neon Terminal in dark mode, and so do the home server's Forgejo, docs site and Glance start page, and terry's Proxmox web UI.
 
 ## What a theme covers
 
@@ -22,6 +23,8 @@ Each one is complete on its own and has only its own mode. Together they make a 
 |---|---|
 | `README.md` | People: the design philosophy and foundations. |
 | `THEME.md` | Building: tokens, components, markup and rules, written to be followed literally by a person or an AI agent. |
+
+Materia UI also has `upstream/`, the [bruceblay/materia-ui](https://github.com/bruceblay/materia-ui) repo as a git submodule. Run `git submodule update --init materia-ui/upstream` to get it. Its THEME.md copies the CSS it uses, so nothing that uses this repo needs the submodule checked out; [its README](materia-ui/README.md#how-its-kept-here) says how to update it.
 
 [`examples/`](examples/) has a sample page per theme, and the [themes pages on baron-hines.github.io](https://baron-hines.github.io/projects/themes/) render every token and component live, straight from these files.
 
@@ -53,7 +56,8 @@ Small fixes that change no rule, such as typos or a broken link, can skip the pr
 
 4. Say which mode it is in the root README's table, and whether it pairs with another theme.
 5. Add an example page to `examples/` if it helps.
-6. To show it on baron-hines.github.io, follow "Adding a theme" in [that repo's README](https://github.com/baron-hines/baron-hines.github.io#adding-a-theme).
+6. If the theme is someone else's, add their repo as a git submodule at `<theme>/upstream`, pinned to a release commit, and write the README and THEME.md as above around it, like [Materia UI](materia-ui/). Copy what THEME.md needs into it, so the theme works without the submodule checked out.
+7. To show it on baron-hines.github.io, follow "Adding a theme" in [that repo's README](https://github.com/baron-hines/baron-hines.github.io#adding-a-theme).
 
 ## Removing a theme
 
