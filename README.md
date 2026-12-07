@@ -7,7 +7,7 @@ Two design systems, kept as plain files so people and AI agents can apply them t
 | [Neon Terminal](neon-terminal/) | Dark | Signal in the dark: near-black, one hot cyan for action, neon only where it means something. |
 | [Tidewater](tidewater/) | Light | Cyan, then quiet: one calm hue for every action, cool neutrals, nothing extra. |
 
-Each one is complete on its own and has only its own mode. Together they make a light/dark pair: [baron-hines.github.io](https://baron-hines.github.io/) uses Tidewater in light mode and Neon Terminal in dark mode, and so do the home server's Forgejo, docs site and Glance start page.
+Each one is complete on its own and has only its own mode. Together they make a light/dark pair: [baron-hines.github.io](https://baron-hines.github.io/) uses Tidewater in light mode and Neon Terminal in dark mode, and so do the home server's Forgejo, docs site and Glance start page, and terry's Proxmox web UI.
 
 ## What a theme covers
 
@@ -57,7 +57,7 @@ Small fixes that change no rule, such as typos or a broken link, can skip the pr
 
 ## Removing a theme
 
-1. Check where it's used. Each theme's README lists that under **Where it's used**, and baron-hines.github.io, the home server's Forgejo, its docs site and Glance on terry are the current users.
+1. Check where it's used. Each theme's README lists that under **Where it's used**, and baron-hines.github.io, the home server's Forgejo, its docs site, and Glance and the Proxmox web UI on terry are the current users.
 2. Remove it from those projects first. For baron-hines.github.io, follow "Removing a theme" in [its README](https://github.com/baron-hines/baron-hines.github.io#removing-a-theme). Its build fails if a theme it lists has gone from here.
 3. Then delete the theme's folder and its example page, remove it from the table above, and remove any of its entries in `PROPOSALS.md`.
 4. If it was half of the light/dark pair, say what replaces it in the root README.

@@ -33,5 +33,6 @@ To build with it, follow [THEME.md](THEME.md). It has the tokens, the components
 - The self-hosted Forgejo on the home server, as its dark theme.
 - The docs site on the home server (baron-hines/docs), as its dark mode, in `docs/stylesheets/theme.css`.
 - Glance, the start page on terry (baron-hines/terry), as its dark mode, in `docker/glance/assets/theme.css`.
+- Proxmox's web UI on terry (baron-hines/terry), as the Neon Terminal color theme and the dark half of the auto one, with Proxmox's logo and favicon recolored, in `proxmox/themes/`.
 
 Its light counterpart is [Tidewater](../tidewater/).
